@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Player</title>
+  <link rel="stylesheet" href="task3.css" />
+</head>
+<body>
+  <div class="music-container">
+    <h2 class="player-title">🎧 My Music Player</h2>
+
+    <div class="music-info">
+      <h3 id="title">Song Title</h3>
+      <p id="artist">Artist Name</p>
+    </div>
+
+    <div class="img-container">
+      <img id="cover" src="/Task 3/images/headphone.jpg"  />
+    </div>
+
+    <audio id="audio"></audio>
+
+    <div class="progress-container" id="progress-container">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="time-display">
+      <span id="current-time">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev" class="action-btn">⏮</button>
+      <button id="play" class="action-btn">▶</button>
+      <button id="stop" class="action-btn">⏹</button>
+      <button id="next" class="action-btn">⏭</button>
+    </div>
+
+    <div class="volume-container">
+      <label for="volume">🔊</label>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7" />
+    </div>
+
+    <div class="add-song">
+      <label for="fileInput" class="add-btn">➕ Add Song</label>
+      <input type="file" id="fileInput" accept="audio/mp3" hidden />
+    </div>
+  </div>
+
+  <script src="task3.js"></script>
+</body>
+</html>

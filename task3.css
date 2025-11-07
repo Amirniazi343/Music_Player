@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #25254b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.music-container {
+  background: #2c2c54;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.player-title {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #ff9f43;
+}
+
+.img-container {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 15px auto;
+  box-shadow: 0 0 20px rgba(255, 159, 67, 0.4);
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.music-info h3 {
+  font-size: 1.2rem;
+}
+
+.music-info p {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.progress-container {
+  background: #3d3d63;
+  border-radius: 5px;
+  cursor: pointer;
+  height: 6px;
+  margin: 15px 0;
+  width: 100%;
+}
+
+.progress {
+  background: #ff9f43;
+  height: 6px;
+  width: 0%;
+  border-radius: 5px;
+}
+
+.time-display {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  color: #ff9f43;
+  font-size: 1.6rem;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.2);
+  color: #feca57;
+}
+
+.volume-container {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#volume {
+  width: 100px;
+  margin-left: 10px;
+}
+
+/* Add Song Button */
+.add-song {
+  margin-top: 20px;
+}
+
+.add-btn {
+  display: inline-block;
+  background: #ff9f43;
+  color: #2c2c54;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #feca57;
+}
